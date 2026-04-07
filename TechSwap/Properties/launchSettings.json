@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TechSwap (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "TechSwap (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
